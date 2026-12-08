@@ -55,6 +55,7 @@ a{color:inherit}
 /* nav */
 .nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(16,22,26,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:21;background:var(--night)}
+.nav-right{display:flex;align-items:center;gap:12px}.kofi{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:2px solid var(--gold);background:rgba(16,22,26,.45);color:#ff6b7a;transition:transform .15s}.kofi:hover{transform:scale(1.08)}.kofi svg{width:22px;height:22px}
 .nav .inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:10px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-weight:900;letter-spacing:.06em;font-size:15px}
 .brand img{width:34px;height:34px;border-radius:8px}
@@ -191,7 +192,7 @@ footer a:hover{color:var(--gold-hi)}
   <div class="inner">
     <a class="brand" href="#top"><img src="assets/icon-64.webp" alt="" width="34" height="34"><span>BATTLE ARENA MASTERS</span></a>
     <nav aria-label="Main"><a href="#play">How it plays</a><a href="#heroes">Heroes</a><a href="#playtest">Playtest</a><a href="#faq">FAQ</a></nav>
-    <a class="btn btn-gold" href="#playtest">Playtest</a>
+    <div class="nav-right"><a class="kofi" href="https://ko-fi.com/battlearenamasters" target="_blank" rel="noopener" aria-label="Support the game on Ko-fi" title="Support the game on Ko-fi"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21s-7.5-4.6-10-9.2C.3 8.6 2.1 4.5 6 4.5c2.2 0 3.6 1.2 4.5 2.4h3C14.4 5.7 15.8 4.5 18 4.5c3.9 0 5.7 4.1 4 7.3C19.5 16.4 12 21 12 21z"/></svg></a><a class="btn btn-gold" href="#playtest">Playtest</a></div>
   </div>
 </header>
 
