@@ -132,7 +132,7 @@ h2{margin:0 0 14px;font-family:var(--display);font-weight:900;font-size:clamp(28
 
 /* heroes */
 .heroes-band{background:linear-gradient(180deg,var(--night),var(--stone) 30%,var(--stone))}
-.roster{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.roster{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 @media (max-width:1000px){.roster{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:620px){.roster{grid-template-columns:repeat(2,1fr)}}
 .card{position:relative;background:var(--stone-2);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;min-width:0;transition:border-color .15s,transform .15s}
@@ -218,7 +218,7 @@ footer a:hover{color:var(--gold-hi)}
     <div class="inner">
       <div class="fact"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><circle cx="12" cy="7" r="3.2"/><circle cx="5" cy="9" r="2.4"/><circle cx="19" cy="9" r="2.4"/><path d="M6.5 20c0-3.4 2.5-6 5.5-6s5.5 2.6 5.5 6zM0 20c0-2.6 1.9-4.6 4.4-4.6 1 0 1.9.3 2.6.8A7.6 7.6 0 0 0 5 20zm24 0h-5a7.6 7.6 0 0 0-2-3.8c.7-.5 1.6-.8 2.6-.8 2.5 0 4.4 2 4.4 4.6z"/></g></svg><b>3v3</b><span>team battles</span></div>
       <div class="fact"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M12 6.5V12l3.5 2.5M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z"/></svg><b>4–6 min</b><span>per match</span></div>
-      <div class="fact"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 4 5v6.5c0 5 3.4 9.4 8 10.5 4.6-1.1 8-5.5 8-10.5V5l-8-3zm0 4.2 1.5 3.1 3.4.5-2.5 2.4.6 3.4-3-1.6-3 1.6.6-3.4-2.5-2.4 3.4-.5z"/></svg><b>10</b><span>unique heroes</span></div>
+      <div class="fact"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 4 5v6.5c0 5 3.4 9.4 8 10.5 4.6-1.1 8-5.5 8-10.5V5l-8-3zm0 4.2 1.5 3.1 3.4.5-2.5 2.4.6 3.4-3-1.6-3 1.6.6-3.4-2.5-2.4 3.4-.5z"/></svg><b>12</b><span>unique heroes</span></div>
       <div class="fact"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3h2.5v2H9V3h2.2v2h1.6V3H15v2h1.5V3H19v5l-2 2v8h2v3H5v-3h2v-8L5 8zm5.5 9v6h3v-6a1.5 1.5 0 0 0-3 0z"/></svg><b>1</b><span>tower to win</span></div>
     </div>
   </div>
@@ -229,7 +229,7 @@ footer a:hover{color:var(--gold-hi)}
       <h2>Easy to learn. Hard to master.</h2>
       <p class="intro">You won't spend the match tapping on targets. Your hero attacks on its own. Your job is the part that matters: where you stand, which fights you take, and when you fire your special.</p>
       <div class="steps">
-        <div class="step"><div class="n">1</div><h3>Pick your hero</h3><p>Twelve heroes, each with a clear job. Hook enemies, shake the ground, shield friends or line up the perfect shot.</p><span class="tag">Tank · Fighter · Marksman · Assassin · Mage · Siege · Support</span></div>
+        <div class="step"><div class="n">1</div><h3>Pick your hero</h3><p>Twelve heroes, each with a clear job. Hook enemies, shake the ground, shield friends or line up the perfect shot.</p><span class="tag">Tank · Fighter · Marksman · Assassin · Mage · Support</span></div>
         <div class="step"><div class="n">2</div><h3>Move and position</h3><p>Your hero attacks a random enemy in range. Stand close to the one you want to hit, and stay away from the ones you don't.</p><span class="tag">One thumb on the joystick</span></div>
         <div class="step"><div class="n">3</div><h3>Time your special</h3><p>Tap and it picks a target for you, or drag to aim it yourself. The right special at the right moment wins the fight.</p><span class="tag">Tap to auto-target · Drag to aim</span></div>
       </div>
@@ -250,18 +250,20 @@ footer a:hover{color:var(--gold-hi)}
     <div class="inner">
       <p class="eyebrow">The roster</p>
       <h2>Meet the heroes</h2>
-      <p class="intro">Every hero has a special and a passive trait that make them play in their own way. Learn one in a match. Master all ten and how they work together.</p>
+      <p class="intro">Every hero has a special and a passive trait that make them play in their own way. Learn one in a match. Master all twelve and how they work together.</p>
       <div class="roster">
         <article class="card"><img src="assets/knut.webp" alt="Knut" loading="lazy"><div class="b"><span class="role">Tank</span><h3>Knut</h3><p>A walrus harbour guard whose anchor drags fleeing enemies right back to his team.</p><span class="sp">Anchor Throw</span></div></article>
-        <article class="card"><img src="assets/oaken.webp" alt="Oaken" loading="lazy"><div class="b"><span class="role">Tank</span><h3>Oaken</h3><p>A living fortress who shakes the ground. Slam around him, or send a quake down a line and knock enemies back.</p><span class="sp">Worldbreaker</span></div></article>
-        <article class="card"><img src="assets/fenn.webp" alt="Fenn" loading="lazy"><div class="b"><span class="role">Fighter</span><h3>Fenn</h3><p>A frontier hunter who never fights alone. His spirit wolf runs down anyone who flees.</p><span class="sp">Call of the Pack</span></div></article>
-        <article class="card"><img src="assets/tyra.webp" alt="Tyra" loading="lazy"><div class="b"><span class="role">Marksman</span><h3>Tyra</h3><p>A calm woodland archer. Hold your ground, wait for the opening, land one heavy bolt.</p><span class="sp">Arrow Volley · Pinpoint Bolt</span></div></article>
-        <article class="card"><img src="assets/tikta.webp" alt="Tikta" loading="lazy"><div class="b"><span class="role">Assassin</span><h3>Tikta</h3><p>Quick and venomous. Four poisoned needles finish off anyone already hurt.</p><span class="sp">Needle Storm · Venom Spike</span></div></article>
-        <article class="card"><img src="assets/bram.webp" alt="Bram" loading="lazy"><div class="b"><span class="role">Marksman</span><h3>Bram</h3><p>A boar blacksmith whose thrown hammer bounces from enemy to enemy.</p><span class="sp">Hammer Throw · Anvil Drop</span></div></article>
-        <article class="card"><img src="assets/blast.webp" alt="Blast" loading="lazy"><div class="b"><span class="role">Mage</span><h3>Blast</h3><p>A grinning goblin with too many bombs, turning the arena into fire and smoke.</p><span class="sp">Supernova · Inferno Lane</span></div></article>
-        <article class="card"><img src="assets/kelva.webp" alt="Kelva" loading="lazy"><div class="b"><span class="role">Mage</span><h3>Kelva</h3><p>A quiet mage under a giant bell. Her ringing wave slows enemies and protects friends.</p><span class="sp">Resonance Wave · Sanctuary Chime</span></div></article>
-        <article class="card"><img src="assets/hilde.webp" alt="Hilde" loading="lazy"><div class="b"><span class="role">Siege</span><h3>Hilde</h3><p>A crafty engineer whose powder kegs crack towers and blast enemies into walls.</p><span class="sp">Powder Keg</span></div></article>
-        <article class="card"><img src="assets/moa.webp" alt="Moa" loading="lazy"><div class="b"><span class="role">Support</span><h3>Moa</h3><p>A jungle priestess who saves friends at the last second with golden honey shields.</p><span class="sp">Honey Guard · Honey Field</span></div></article>
+        <article class="card"><img src="assets/ragn.webp" alt="Ragn" loading="lazy"><div class="b"><span class="role">Fighter</span><h3>Ragn</h3><p>A werewolf who leaps on his prey, stuns it and shoves it far back.</p><span class="sp">Moon Leap</span></div></article>
+        <article class="card"><img src="assets/bonk.webp" alt="Bonk" loading="lazy"><div class="b"><span class="role">Fighter</span><h3>Bonk</h3><p>A caveman with a giant club. Every fourth swing lands extra hard.</p><span class="sp">Ground Slam</span></div></article>
+        <article class="card"><img src="assets/tyra.webp" alt="Tyra" loading="lazy"><div class="b"><span class="role">Marksman</span><h3>Tyra</h3><p>A calm archer who hits from very far away. Wait for the opening, then land one heavy bolt.</p><span class="sp">Arrow Volley · Pinpoint Bolt</span></div></article>
+        <article class="card"><img src="assets/bram.webp" alt="Bram" loading="lazy"><div class="b"><span class="role">Marksman</span><h3>Bram</h3><p>A boar blacksmith who throws his huge hammer through every enemy in a line, and it flies back.</p><span class="sp">Hammer Line</span></div></article>
+        <article class="card"><img src="assets/kugg.webp" alt="Kugg" loading="lazy"><div class="b"><span class="role">Marksman</span><h3>Kugg</h3><p>A rune golem who anchors to the ground and turns into a long-range cannon.</p><span class="sp">Anchor</span></div></article>
+        <article class="card"><img src="assets/fenn.webp" alt="Fenn" loading="lazy"><div class="b"><span class="role">Assassin</span><h3>Fenn</h3><p>A phantom knight who fades into a ghost, slips past the front line and strikes from the shadows.</p><span class="sp">Spectral Veil</span></div></article>
+        <article class="card"><img src="assets/tikta.webp" alt="Tikta" loading="lazy"><div class="b"><span class="role">Assassin</span><h3>Tikta</h3><p>Tiny and deadly. Four poisoned needles finish off anyone already hurt.</p><span class="sp">Needle Storm</span></div></article>
+        <article class="card"><img src="assets/ravna.webp" alt="Ravna" loading="lazy"><div class="b"><span class="role">Assassin</span><h3>Ravna</h3><p>A crow-masked hunter who turns into a flock of crows and tears through everyone in her way.</p><span class="sp">Night Flight</span></div></article>
+        <article class="card"><img src="assets/blast.webp" alt="Blast" loading="lazy"><div class="b"><span class="role">Mage</span><h3>Blast</h3><p>A grinning goblin with too many bombs, turning the arena into fire and smoke.</p><span class="sp">Supernova</span></div></article>
+        <article class="card"><img src="assets/nassla.webp" alt="Nässla" loading="lazy"><div class="b"><span class="role">Mage</span><h3>Nässla</h3><p>A swamp witch whose poison thickets slow enemies. Kill her once and she rises again.</p><span class="sp">Thorn Thicket</span></div></article>
+        <article class="card"><img src="assets/moa.webp" alt="Moa" loading="lazy"><div class="b"><span class="role">Support</span><h3>Moa</h3><p>A jungle priestess who saves friends at the last second with golden honey shields.</p><span class="sp">Honey Rush</span></div></article>
       </div>
     </div>
   </section>
